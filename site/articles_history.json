@@ -1,5 +1,32 @@
 [
   {
+    "title": "How to connect your SQL Server 2025 semantic search for free",
+    "link": "https://www.sqlservercentral.com/articles/how-to-connect-your-sql-server-2025-semantic-search-for-free",
+    "summary": "Introduction In previous articles, we learned how to use AI-powered semantic search in SQL Server 2025. To summarize, we use AI to create a smarter search in our database. It is similar to Google Search, but it allows us to perform AI-powered semantic searches directly from T-SQL. Previously, we used the LIKE operator in T-SQL or Full-Text [&#8230;]\nThe post How to connect your SQL Server 2025 semantic search for free appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 27 Nov 2026 00:00:53 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Chebyshev’s Inequality in SQL Server",
+    "link": "https://www.sqlservercentral.com/articles/chebyshevs-inequality-in-sql-server",
+    "summary": "In statistics when you have a dataset with no information about the shape of the distribution how can you estimate a safety net when you only know the mean and the variance? Let’s see how this can be done in SQL Server using Chebyshev’s inequality.\nThe post Chebyshev’s Inequality in SQL Server appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 27 Nov 2026 00:00:13 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "AI for DBAs: How the heck to get started (Even if you're skeptical)",
+    "link": "https://am2.co/2026/11/ai-for-dbas-start-here/",
+    "summary": "The hardest part of learning something new is getting started. It&rsquo;s easy to feel like you&rsquo;re staring at a highway with no on-ramps. I spent years looking at folks driving PowerShell at highway speeds, unable to find an accessible on-ramp. I eventually got going, but it was hard to get going with PowerShell. (I&rsquo;m still not that great at it, tbh.)",
+    "source": "Andy Mallon (am2)",
+    "tag": "DBA Life",
+    "pub": "Mon, 30 Nov 2026 00:00:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "[Video] Office Hours: Reflecting on Microsoft Ignite from Cabo",
     "link": "https://www.brentozar.com/archive/2026/11/video-office-hours-reflecting-on-microsoft-ignite-from-cabo/",
     "summary": "Microsoft&#8217;s annual conference has come and gone, and it&#8217;s time to look back on the surprisingly light database news before taking your top-voted questions from https://pollgab.com/room/brento. Prefer listening to this via podcast? Good news! You can now subscribe to Office Hours on Spotify, Apple Podcasts, Podcast Index, Podcast Addict, Podchaser, and anywhere else fine podcasts [&#8230;]",
@@ -1770,33 +1797,6 @@
     "source": "Simple Talk (Redgate)",
     "tag": "Deep Dive",
     "pub": "Wed, 19 Aug 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Eleven SQL Server Interview Questions That Look Far Too Easy",
-    "link": "https://blog.sqlauthority.com/2026/08/20/eleven-sql-server-interview-questions-that-look-far-too-easy/?utm_source=rss&utm_medium=rss&utm_campaign=eleven-sql-server-interview-questions-that-look-far-too-easy",
-    "summary": "These eleven SQL Server interview questions look far too easy, and every one of them has stopped somebody senior.\nFirst appeared on Eleven SQL Server Interview Questions That Look Far Too Easy",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Thu, 20 Aug 2026 01:30:36 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Throwback Review: Using the Original SQL Server Debugger",
-    "link": "https://www.brentozar.com/archive/2026/08/throwback-review-using-the-original-sql-server-debugger/",
-    "summary": "I&#8217;ve got a special treat for you today! I was cleaning out my garage and you&#8217;ll never guess what I found! That&#8217;s right: it&#8217;s an original SQL Server debugger console! You&#8217;ve probably heard the older folks in your shop wax reminiscent about how cool the debugger used to be, especially in combination with Profiler, and [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Tue, 18 Aug 2026 13:15:23 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Automating SSAS Multidimensional Security Audits with PowerShell",
-    "link": "https://www.sqlservercentral.com/articles/automating-ssas-multidimensional-security-audits-with-powershell",
-    "summary": "This article presents a way to audit your SSAS cubes using PowerShell to prepare for any audit questions about who has access to the data.\nThe post Automating SSAS Multidimensional Security Audits with PowerShell appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 19 Aug 2026 00:00:07 +0000",
     "ai_summary": ""
   }
 ]
