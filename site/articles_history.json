@@ -1,5 +1,23 @@
 [
   {
+    "title": "How to Store AI Output in SQL Server: A Practical Data Model",
+    "link": "https://www.sqlservercentral.com/articles/how-to-store-ai-output-in-sql-server-a-practical-data-model",
+    "summary": "Learn how to store AI output in SQL Server with a practical schema for model lineage, JSON, human review, citations, and SQL Server 2025 vectors.\nThe post How to Store AI Output in SQL Server: A Practical Data Model appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Wed, 02 Dec 2026 00:00:54 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Simple way to export SQL Server data to Text Files",
+    "link": "https://www.sqlservercentral.com/articles/simple-way-to-export-sql-server-data-to-text-files-3",
+    "summary": "You need to share selected data from your SQL Server database with an external user without providing access to the database. What are ways you can export data from SQL Server?\nThe post Simple way to export SQL Server data to Text Files appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Wed, 02 Dec 2026 00:00:29 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Who’s Hiring Database People? December 2026 Edition",
     "link": "https://www.brentozar.com/archive/2026/12/whos-hiring-database-people-december-2026-edition/",
     "summary": "Is your company hiring for a database position as of December 2026? Do you wanna work with the kinds of people who read this blog? Let&#8217;s make a love connection. If your company is hiring, leave a comment. The rules: Your comment must include the job title, and either a link to the full job [&#8230;]",
@@ -1779,24 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Fri, 21 Aug 2026 00:00:41 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "What does a modern DBA actually do? 6 key points from a senior DBA",
-    "link": "https://www.sqlservercentral.com/articles/what-does-a-modern-dba-actually-do-6-key-points-from-a-senior-dba",
-    "summary": "We sat down with Lee Brownhill, a senior DBA and Redgate Ambassador with 20 years of experience, to get his honest take on where the role is heading – and what database professionals are actually focused on right now. \nThe post What does a modern DBA actually do? 6 key points from a senior DBA appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Fri, 21 Aug 2026 00:00:24 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How Azure Arc allows a DB admin to become SQL Server sysadmin – the vulnerability explained",
-    "link": "https://www.red-gate.com/simple-talk/data-security-privacy-compliance/how-azure-arc-allows-a-db-admin-to-become-sql-server-sysadmin-the-vulnerability-explained/",
-    "summary": "Learn how db_ddladmin permissions plus Azure Arc's SQL extension create a confused-deputy attack path to sysadmin — and how to detect and mitigate it.&#8230;\nThe post How Azure Arc allows a DB admin to become SQL Server sysadmin &#8211; the vulnerability explained appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Fri, 21 Aug 2026 12:00:00 +0000",
     "ai_summary": ""
   }
 ]
