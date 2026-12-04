@@ -1,5 +1,32 @@
 [
   {
+    "title": "Power BI incremental refresh: how to check it's working from SQL Server (and fix it when it isn't)",
+    "link": "https://www.sqlservercentral.com/articles/power-bi-incremental-refresh-how-to-check-its-working-from-sql-server-and-fix-it-when-it-isnt",
+    "summary": "The morning refresh comes round and Power BI incremental refresh isn't improving performance. This articles shows you how to detect and fix this.\nThe post Power BI incremental refresh: how to check it&#039;s working from SQL Server (and fix it when it isn&#039;t) appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 04 Dec 2026 00:00:45 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "AI Abbreviations: The Words Everyone Nods Along To",
+    "link": "https://blog.sqlauthority.com/2026/12/02/ai-abbreviations-explained/",
+    "summary": "AI abbreviations now show up in every meeting, job post and vendor demo, and most of us nod along. This cheat sheet explains the eight that matter most, including RSI, RAG, MCP, guardrails and the agent harness. Then a scannable list of more than fifty terms, and three questions to get you through the next meeting.\nFirst appeared on AI Abbreviations: The Words Everyone Nods Along To",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Wed, 02 Dec 2026 01:30:22 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Is Your Database Ready for AI? Take the Quiz",
+    "link": "https://blog.sqlauthority.com/2026/12/01/is-your-database-ready-for-ai-quiz/",
+    "summary": "Is your database ready for AI? Twelve questions, one point each, and four results at the end. Be honest. Nobody's watching, and the model will find out anyway.\nFirst appeared on Is Your Database Ready for AI? Take the Quiz",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Tue, 01 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "How to Store AI Output in SQL Server: A Practical Data Model",
     "link": "https://www.sqlservercentral.com/articles/how-to-store-ai-output-in-sql-server-a-practical-data-model",
     "summary": "Learn how to store AI output in SQL Server with a practical schema for model lineage, JSON, human review, citations, and SQL Server 2025 vectors.\nThe post How to Store AI Output in SQL Server: A Practical Data Model appeared first on SQLServerCentral.",
@@ -1770,33 +1797,6 @@
     "source": "Simple Talk (Redgate)",
     "tag": "Deep Dive",
     "pub": "Mon, 24 Aug 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Full, Differential and Log Backups: A Practical Guide",
-    "link": "https://blog.sqlauthority.com/2026/08/25/full-differential-and-log-backups-a-practical-guide/?utm_source=rss&utm_medium=rss&utm_campaign=full-differential-and-log-backups-a-practical-guide",
-    "summary": "Full, differential and log backups are the three things almost every SQL Server DBA can define, and the three things a surprising number of us get wrong under pressure at two in the morning.\nFirst appeared on Full, Differential and Log Backups: A Practical Guide",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Tue, 25 Aug 2026 01:30:02 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "What AI Thinks a DBA Does All Day",
-    "link": "https://blog.sqlauthority.com/2026/08/24/what-ai-thinks-a-dba-does-all-day/?utm_source=rss&utm_medium=rss&utm_campaign=what-ai-thinks-a-dba-does-all-day",
-    "summary": "What AI thinks a DBA does all day is a calm, orderly, deeply reassuring Tuesday. It has backups, documentation, proactive health checks, and apparently a door that closes. I asked. Then I wrote down my actual Tuesday. Its day has six items. Mine has thirteen.\nFirst appeared on What AI Thinks a DBA Does All Day",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Mon, 24 Aug 2026 01:30:08 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How We Reduced SQL Server Infrastructure Costs by 33% on AWS: Lessons From a Database Operations Manager",
-    "link": "https://www.sqlservercentral.com/articles/how-we-reduced-sql-server-infrastructure-costs-by-33-on-aws-lessons-from-a-database-operations-manager",
-    "summary": "Read a story about how one company saved substantially on their cloud costs with a few simple changes and no interruptions to service.\nThe post How We Reduced SQL Server Infrastructure Costs by 33% on AWS: Lessons From a Database Operations Manager appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Fri, 21 Aug 2026 00:00:41 +0000",
     "ai_summary": ""
   }
 ]
