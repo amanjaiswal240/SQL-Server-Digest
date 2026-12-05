@@ -1,5 +1,14 @@
 [
   {
+    "title": "How to enable Entra-only authentication on Azure SQL without locking anyone out",
+    "link": "https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender/",
+    "summary": "Enable Entra-only authentication on Azure SQL without lockouts. Tested steps for managed identities, Defender for SQL, auditing and private endpoints.&#8230;\nThe post How to enable Entra-only authentication on Azure SQL without locking anyone out appeared first on Simple Talk.",
+    "source": "Simple Talk (Redgate)",
+    "tag": "Deep Dive",
+    "pub": "Fri, 04 Dec 2026 12:00:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Power BI incremental refresh: how to check it's working from SQL Server (and fix it when it isn't)",
     "link": "https://www.sqlservercentral.com/articles/power-bi-incremental-refresh-how-to-check-its-working-from-sql-server-and-fix-it-when-it-isnt",
     "summary": "The morning refresh comes round and Power BI incremental refresh isn't improving performance. This articles shows you how to detect and fix this.\nThe post Power BI incremental refresh: how to check it&#039;s working from SQL Server (and fix it when it isn&#039;t) appeared first on SQLServerCentral.",
@@ -1788,15 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Mon, 24 Aug 2026 00:00:51 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "9 things I wish SQL Server had (and why they’d matter)",
-    "link": "https://www.red-gate.com/simple-talk/databases/sql-server/9-things-i-wish-sql-server-had-and-why-theyd-matter/",
-    "summary": "A T-SQL veteran's wish list: 9 missing SQL Server features that would simplify auditing, data validation, graph queries, and error handling.&#8230;\nThe post 9 things I wish SQL Server had (and why they&#8217;d matter) appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Mon, 24 Aug 2026 12:00:00 +0000",
     "ai_summary": ""
   }
 ]
