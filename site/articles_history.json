@@ -1,5 +1,23 @@
 [
   {
+    "title": "Fixing Incorrect Sales Totals Caused by Joins in SQL Server",
+    "link": "https://www.sqlservercentral.com/articles/fixing-incorrect-sales-totals-caused-by-joins-in-sql-server",
+    "summary": "This article shows a common problem that slips into T-SQL joins when an aggregate is used with DISTINCT.\nThe post Fixing Incorrect Sales Totals Caused by Joins in SQL Server appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Mon, 07 Dec 2026 00:00:36 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "The Top 10 SQL Server Wait Types, Worldwide",
+    "link": "https://www.sqlservercentral.com/articles/the-top-10-sql-server-wait-types-worldwide",
+    "summary": "SQL Server uses wait stats to track what queries are waiting on. Rather than monitoring gazillions of Perfmon counters and DMV objects, the easiest way to make your queries go faster is to ask, “What is my server waiting on?” Then, focus your efforts on your server’s top wait type.\nThe post The Top 10 SQL Server Wait Types, Worldwide appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Mon, 07 Dec 2026 00:00:53 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "How to enable Entra-only authentication on Azure SQL without locking anyone out",
     "link": "https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender/",
     "summary": "Enable Entra-only authentication on Azure SQL without lockouts. Tested steps for managed identities, Defender for SQL, auditing and private endpoints.&#8230;\nThe post How to enable Entra-only authentication on Azure SQL without locking anyone out appeared first on Simple Talk.",
@@ -1779,24 +1797,6 @@
     "source": "SQL Authority (Pinal Dave)",
     "tag": "Tips",
     "pub": "Wed, 26 Aug 2026 01:30:53 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "The memory toll of VARCHAR(MAX) in SQL Server",
-    "link": "https://www.sqlservercentral.com/articles/the-memory-toll-of-varcharmax-in-sql-server",
-    "summary": "Introduction When designing the tables or writing the stored procedures in SQL Server, we get easily tempted to choose the path of least resistance. When deciding how much space to allocate for a text column in a database table which may contain the description of a product, a product name, or an additional comment/remarks, it [&#8230;]\nThe post The memory toll of VARCHAR(MAX) in SQL Server appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Mon, 24 Aug 2026 00:00:14 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How a SQL Server backup can execute attacker code during restore",
-    "link": "https://www.sqlservercentral.com/articles/how-a-sql-server-backup-can-execute-attacker-code-during-restore",
-    "summary": "CVE-2026-47295 is a SQL Server vulnerability that lets a maliciously crafted database backup execute attacker-controlled code with sysadmin privileges during a routine RESTORE DATABASE operation.\nThe post How a SQL Server backup can execute attacker code during restore appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Mon, 24 Aug 2026 00:00:51 +0000",
     "ai_summary": ""
   }
 ]
