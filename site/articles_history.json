@@ -1,5 +1,32 @@
 [
   {
+    "title": "Query Exercise: Tune a Slow Query with a Weird Plan",
+    "link": "https://www.brentozar.com/archive/2026/12/query-exercise-tune-a-slow-query-with-a-weird-plan/",
+    "summary": "Think about how you&#8217;d accomplish this data request: Given the Users table in the Stack Overflow database, find the Users whose DisplayName starts with Brent, who also happen to be in the top 1,000,000 by Reputation overall. Read that sentence again carefully, because it&#8217;s important, and it&#8217;s easy to get wrong. How would you write [&#8230;]",
+    "source": "Brent Ozar Unlimited",
+    "tag": "Performance",
+    "pub": "Tue, 08 Dec 2026 13:15:03 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Restore Drill: Pick One Backup and Actually Restore It",
+    "link": "https://blog.sqlauthority.com/2026/12/08/restore-drill-pick-one-backup/",
+    "summary": "A restore drill is one hour a month, and it is the only thing that turns a backup from a hope into a fact.\nFirst appeared on Restore Drill: Pick One Backup and Actually Restore It",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Tue, 08 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Database Health Check for Year End: Twelve Things to Run",
+    "link": "https://blog.sqlauthority.com/2026/12/07/database-health-check-for-year-end/",
+    "summary": "A database health check before the holidays takes one afternoon, and it is the cheapest insurance you will buy this year.\nFirst appeared on Database Health Check for Year End: Twelve Things to Run",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Mon, 07 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Fixing Incorrect Sales Totals Caused by Joins in SQL Server",
     "link": "https://www.sqlservercentral.com/articles/fixing-incorrect-sales-totals-caused-by-joins-in-sql-server",
     "summary": "This article shows a common problem that slips into T-SQL joins when an aggregate is used with DISTINCT.\nThe post Fixing Incorrect Sales Totals Caused by Joins in SQL Server appeared first on SQLServerCentral.",
@@ -1770,33 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Wed, 26 Aug 2026 00:00:51 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "What your AI strategy is missing (according to the people who know your data best)",
-    "link": "https://www.red-gate.com/simple-talk/ai/what-your-ai-strategy-is-missing-according-to-the-people-who-know-your-data-best/",
-    "summary": "Our AI panel of database experts shared 10 sharp, practical insights on how to adopt AI responsibly. Top strategies with real-world examples.\n&#8230;\nThe post What your AI strategy is missing (according to the people who know your data best) appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Wed, 26 Aug 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "It’s Been 10 Years. Has Microsoft Built What You Voted For?",
-    "link": "https://www.brentozar.com/archive/2026/08/its-been-10-years-has-microsoft-built-what-you-voted-for/",
-    "summary": "Ten years ago, I published a blog post with the top 10 most highly upvoted requests for Microsoft SQL Server as shown on their feedback site at the time, Connect.Microsoft.com. That site has gone out to a nice farm upstate, but let&#8217;s revisit that top 10 list to see whether Microsoft actually built what you [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Tue, 25 Aug 2026 13:15:16 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Using Historical Data to Confirm Performance Improvements",
-    "link": "https://blog.sqlauthority.com/2026/08/26/using-historical-data-to-confirm-performance-improvements/?utm_source=rss&utm_medium=rss&utm_campaign=using-historical-data-to-confirm-performance-improvements",
-    "summary": "Using historical data to confirm performance improvements turns a fast test into evidence the business can defend.\nFirst appeared on Using Historical Data to Confirm Performance Improvements",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Wed, 26 Aug 2026 01:30:53 +0000",
     "ai_summary": ""
   }
 ]
