@@ -1,5 +1,23 @@
 [
   {
+    "title": "[Video] Office Hours Fireside Chat in Las Vegas",
+    "link": "https://www.brentozar.com/archive/2026/12/video-office-hours-fireside-chat-in-las-vegas/",
+    "summary": "It&#8217;s fireside chat time! Let&#8217;s hang out in the backyard, by the fire on a crisp fall evening, and talk through your top-voted questions from https://pollgab.com/room/brento. Here&#8217;s what we covered: 00:00 Start 02:21 DBA Virtuoso: We&#8217;re moving SQL Server from on-prem to GCP on a timeline I think is unrealistic, while also adopting IaC and [&#8230;]",
+    "source": "Brent Ozar Unlimited",
+    "tag": "Performance",
+    "pub": "Thu, 10 Dec 2026 13:15:28 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "How to Do a Free Database Health Check with ChatGPT, Claude, or Copilot",
+    "link": "https://www.brentozar.com/archive/2026/12/how-to-do-a-free-database-health-check-with-chatgpt-claude-or-copilot/",
+    "summary": "You&#8217;ve got a Azure SQL DB, Amazon RDS SQL Server, or Microsoft SQL Server, and you wanna know if it&#8217;s healthy, or why it&#8217;s slow. Short answer: copy/paste this into your prompt: &#8220;Go to https://github.com/BrentOzarULTD/SQL-Server-First-Responder-Kit, read the readme.md, and follow the instructions to generate a health check and an overall performance check.&#8221; That&#8217;s it. That&#8217;ll [&#8230;]",
+    "source": "Brent Ozar Unlimited",
+    "tag": "Performance",
+    "pub": "Wed, 09 Dec 2026 13:15:16 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Query Exercise: Tune a Slow Query with a Weird Plan",
     "link": "https://www.brentozar.com/archive/2026/12/query-exercise-tune-a-slow-query-with-a-weird-plan/",
     "summary": "Think about how you&#8217;d accomplish this data request: Given the Users table in the Stack Overflow database, find the Users whose DisplayName starts with Brent, who also happen to be in the top 1,000,000 by Reputation overall. Read that sentence again carefully, because it&#8217;s important, and it&#8217;s easy to get wrong. How would you write [&#8230;]",
@@ -1779,24 +1797,6 @@
     "source": "Brent Ozar Unlimited",
     "tag": "Performance",
     "pub": "Wed, 26 Aug 2026 13:15:34 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Kerberos Authentication for Aurora PostgreSQL: Mapping AD Groups to Database Roles",
-    "link": "https://www.sqlservercentral.com/articles/kerberos-authentication-for-aurora-postgresql-mapping-ad-groups-to-database-roles",
-    "summary": "Learn how you can enable map your security roles in Aurora PostgreSQL to AD groups using Kerberos.\nThe post Kerberos Authentication for Aurora PostgreSQL: Mapping AD Groups to Database Roles appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 26 Aug 2026 00:00:40 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "sp_TexasHoldEm: Multi-Player Poker in T-SQL",
-    "link": "https://www.sqlservercentral.com/articles/sp_texasholdem-multi-player-poker-in-t-sql",
-    "summary": "Wanna play some Texas Hold ‘Em style poker and make a pile of Query Bucks? Wanna watch other database people playing?\nThe post sp_TexasHoldEm: Multi-Player Poker in T-SQL appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 26 Aug 2026 00:00:51 +0000",
     "ai_summary": ""
   }
 ]
