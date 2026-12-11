@@ -1,5 +1,23 @@
 [
   {
+    "title": "A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured",
+    "link": "https://www.sqlservercentral.com/articles/a-job-queue-table-in-sql-server-six-ways-to-claim-a-job-measured",
+    "summary": "This article is about how to claim a job from a queue table in SQL Server. The queue table is easy to write. It is the claim that is hard.\nThe post A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 11 Dec 2026 00:00:17 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Correct SQL Server Always On Availability Group Not Synchronizing",
+    "link": "https://www.sqlservercentral.com/articles/correct-sql-server-always-on-availability-group-not-synchronizing-2",
+    "summary": "We had an issue with a SQL Server database in an Always On Availability Group (AOAG) where it was not synchronizing the secondary replica even though it was using the “Synchronous commit” Availability Mode for the secondary replica. This article explains how to troubleshoot and resolve:\nThe post Correct SQL Server Always On Availability Group Not Synchronizing appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 11 Dec 2026 00:00:10 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "[Video] Office Hours Fireside Chat in Las Vegas",
     "link": "https://www.brentozar.com/archive/2026/12/video-office-hours-fireside-chat-in-las-vegas/",
     "summary": "It&#8217;s fireside chat time! Let&#8217;s hang out in the backyard, by the fire on a crisp fall evening, and talk through your top-voted questions from https://pollgab.com/room/brento. Here&#8217;s what we covered: 00:00 Start 02:21 DBA Virtuoso: We&#8217;re moving SQL Server from on-prem to GCP on a timeline I think is unrealistic, while also adopting IaC and [&#8230;]",
@@ -1779,24 +1797,6 @@
     "source": "Simple Talk (Redgate)",
     "tag": "Deep Dive",
     "pub": "Thu, 27 Aug 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "I Let AI Recommend SQL Server Indexes Across a Week of Queries",
-    "link": "https://blog.sqlauthority.com/2026/08/28/i-let-ai-recommend-sql-server-indexes-across-a-week-of-queries/?utm_source=rss&utm_medium=rss&utm_campaign=i-let-ai-recommend-sql-server-indexes-across-a-week-of-queries",
-    "summary": "I let AI recommend SQL Server indexes across a week of queries, measured every number before and after, and the result was not the one I expected to write about.\nFirst appeared on I Let AI Recommend SQL Server Indexes Across a Week of Queries",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Fri, 28 Aug 2026 01:30:58 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How to Download the Stack Overflow Database for Postgres",
-    "link": "https://www.brentozar.com/archive/2026/08/how-to-download-the-stack-overflow-database-for-postgres/",
-    "summary": "You wanna learn PostgreSQL, and you wanna use a sample database with big real-world data, the same kinds of issues that pop up with real-life data distribution skew, and fun query challenges. StackOverflow.com provides a free data dump in XML format with their data as of 2024-04. The data is licensed under cc-by-sa 4.0, which [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Wed, 26 Aug 2026 13:15:34 +0000",
     "ai_summary": ""
   }
 ]
