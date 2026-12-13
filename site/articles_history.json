@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Index Key You Cannot See",
+    "link": "https://blog.sqlauthority.com/2026/12/13/hidden-index-key/",
+    "summary": "The index key in this Sunday picture has no drawn outline. Look at the empty space and find the second object.\nFirst appeared on The Index Key You Cannot See",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Sun, 13 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured",
     "link": "https://www.sqlservercentral.com/articles/a-job-queue-table-in-sql-server-six-ways-to-claim-a-job-measured",
     "summary": "This article is about how to claim a job from a queue table in SQL Server. The queue table is easy to write. It is the claim that is hard.\nThe post A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured appeared first on SQLServerCentral.",
@@ -1788,15 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Fri, 28 Aug 2026 00:00:50 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "What is cloud database vendor lock-in? The 3 types explained (and how to audit yours)",
-    "link": "https://www.red-gate.com/simple-talk/cloud/what-is-cloud-database-vendor-lock-in-the-3-types-explained-and-how-to-audit-yours/",
-    "summary": "Cloud database lock-in takes three forms: engine, feature, and operational. Learn which type you're accumulating, and what it would actually cost to undo. &#8230;\nThe post What is cloud database vendor lock-in? The 3 types explained (and how to audit yours) appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Thu, 27 Aug 2026 12:00:00 +0000",
     "ai_summary": ""
   }
 ]
