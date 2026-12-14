@@ -1,5 +1,14 @@
 [
   {
+    "title": "SQL Server 2016 to 2025 Migration – Part 1: Pre-Migration Assessment and Workload Validation",
+    "link": "https://www.sqlservercentral.com/articles/sql-server-2016-to-2025-migration-part-1-pre-migration-assessment-and-workload-validation",
+    "summary": "Kickstart your SQL Server Upgrade and Migration journey. Learn about pre-migration database assessment, code review, evaluate database compatibility, validate performance using Data Migration Assistance(DMA) and workload testing.\nThe post SQL Server 2016 to 2025 Migration – Part 1: Pre-Migration Assessment and Workload Validation appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Mon, 14 Dec 2026 00:00:21 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "The Index Key You Cannot See",
     "link": "https://blog.sqlauthority.com/2026/12/13/hidden-index-key/",
     "summary": "The index key in this Sunday picture has no drawn outline. Look at the empty space and find the second object.\nFirst appeared on The Index Key You Cannot See",
@@ -1788,15 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Fri, 28 Aug 2026 00:00:33 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How to use the Power BI Desktop Bridge to automate tasks in Power BI Desktop and GitHub Copilot",
-    "link": "https://www.sqlservercentral.com/articles/how-to-use-the-power-bi-desktop-bridge-to-automate-tasks-in-power-bi-desktop-and-github-copilot",
-    "summary": "Microsoft continues to blur the line between low-code visual tools and code-first development for Power BI, recently launching a set of official Fabric AI Skills and the Power BI Desktop Bridge preview feature. Together, they allow AI agents to install command-line tools, inspect a running Power BI Desktop process, update a report or model in the Power BI project format (PBIP), and reload the report so that changes appear immediately.\nThe post How to use the Power BI Desktop Bridge to automate t",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Fri, 28 Aug 2026 00:00:50 +0000",
     "ai_summary": ""
   }
 ]
