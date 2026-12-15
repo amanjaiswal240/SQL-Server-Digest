@@ -1,5 +1,23 @@
 [
   {
+    "title": "Query Exercise Answer: Tuning a Slow Query with a Weird Plan",
+    "link": "https://www.brentozar.com/archive/2026/12/query-exercise-answer-tuning-a-slow-query-with-a-weird-plan/",
+    "summary": "For this week&#8217;s Query Exercise, I asked you to rewrite a query that was getting a really weird execution plan. When we put these two indexes in place in a large Stack Overflow database, and we ran this query to find the users named Brent% who were in the top 1,000,000 by reputation points: [crayon-6b2194a455995254661220/] [&#8230;]",
+    "source": "Brent Ozar Unlimited",
+    "tag": "Performance",
+    "pub": "Tue, 15 Dec 2026 13:15:29 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "2026 in Data: What Actually Changed for DBAs",
+    "link": "https://blog.sqlauthority.com/2026/12/14/2026-in-data-what-changed/",
+    "summary": "2026 in data looked loud from the outside. From inside the servers I worked on, three things really changed and most of the noise did not.\nFirst appeared on 2026 in Data: What Actually Changed for DBAs",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Mon, 14 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "SQL Server 2016 to 2025 Migration – Part 1: Pre-Migration Assessment and Workload Validation",
     "link": "https://www.sqlservercentral.com/articles/sql-server-2016-to-2025-migration-part-1-pre-migration-assessment-and-workload-validation",
     "summary": "Kickstart your SQL Server Upgrade and Migration journey. Learn about pre-migration database assessment, code review, evaluate database compatibility, validate performance using Data Migration Assistance(DMA) and workload testing.\nThe post SQL Server 2016 to 2025 Migration – Part 1: Pre-Migration Assessment and Workload Validation appeared first on SQLServerCentral.",
@@ -1779,24 +1797,6 @@
     "source": "Simple Talk (Redgate)",
     "tag": "Deep Dive",
     "pub": "Fri, 28 Aug 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Database Animations: What’s a Residual Predicate and Why Is It Bad?",
-    "link": "https://www.brentozar.com/archive/2026/08/database-animations-whats-a-residual-predicate-and-why-is-it-bad/",
-    "summary": "Normally when you&#8217;re looking at an execution plan, and you see an index seek followed by a key lookup, that means it&#8217;s running relatively quickly. To explain, let&#8217;s take the Users table in the Stack Overflow database and run this query that we explained in this post: [crayon-6a91311eb256a966151295/] As long as we have an index [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Thu, 27 Aug 2026 13:15:41 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Understanding Temp Tables and Table Variables in SQL Server",
-    "link": "https://www.sqlservercentral.com/articles/understanding-temp-tables-and-table-variables-in-sql-server",
-    "summary": "Introduction When building application backends or processing complex data sets in a SQL Server, we frequently need a temporary storage to hold the intermediate query results. For example: Store filtered rows before joining them to another table Hold calculation results inside a stored procedure Break a complex query into smaller readable steps Process a small [&#8230;]\nThe post Understanding Temp Tables and Table Variables in SQL Server appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Fri, 28 Aug 2026 00:00:33 +0000",
     "ai_summary": ""
   }
 ]
