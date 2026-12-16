@@ -1,5 +1,23 @@
 [
   {
+    "title": "What to Do When the SQL Server Keeps Crashing",
+    "link": "https://www.sqlservercentral.com/articles/what-to-do-when-the-sql-server-keeps-crashing",
+    "summary": "At unpredictable, seemingly random times, the SQL Server restarts, locks up, or just stops processing queries.\nThe post What to Do When the SQL Server Keeps Crashing appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Wed, 16 Dec 2026 00:00:07 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "AI Scorecard 2026: Where It Helped and Where It Lied",
+    "link": "https://blog.sqlauthority.com/2026/12/16/ai-scorecard-2026/",
+    "summary": "An AI scorecard, task by task, from a year of database work. Some of these grades surprised me, and one of them has not moved since January.\nFirst appeared on AI Scorecard 2026: Where It Helped and Where It Lied",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Wed, 16 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Query Exercise Answer: Tuning a Slow Query with a Weird Plan",
     "link": "https://www.brentozar.com/archive/2026/12/query-exercise-answer-tuning-a-slow-query-with-a-weird-plan/",
     "summary": "For this week&#8217;s Query Exercise, I asked you to rewrite a query that was getting a really weird execution plan. When we put these two indexes in place in a large Stack Overflow database, and we ran this query to find the users named Brent% who were in the top 1,000,000 by reputation points: [crayon-6b2194a455995254661220/] [&#8230;]",
@@ -1779,24 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Mon, 31 Aug 2026 00:00:31 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Configure SSMS Dark Mode Step By Step",
-    "link": "https://www.sqlservercentral.com/articles/configure-ssms-dark-mode-step-by-step",
-    "summary": "You’re using SQL Server Management Studio (SSMS) and would like to use Dark Mode. You’ve looked at the configuration options and don’t see a way to configure it.\nThe post Configure SSMS Dark Mode Step By Step appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Mon, 31 Aug 2026 00:00:08 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Why SQL Server’s default trigger execution model is a security flaw – and what Microsoft should do about it",
-    "link": "https://www.red-gate.com/simple-talk/databases/sql-server/why-sql-servers-default-trigger-execution-model-is-a-security-flaw-and-what-microsoft-should-do-about-it/",
-    "summary": "SQL Server triggers execute under the caller's privileges by default - not the creator's. Learn why this design enables privilege escalation, how Oracle and Service Broker do it differently, and what a safer EXECUTE AS default would look like.&#8230;\nThe post Why SQL Server&#8217;s default trigger execution model is a security flaw &#8211; and what Microsoft should do about it appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Fri, 28 Aug 2026 12:00:00 +0000",
     "ai_summary": ""
   }
 ]
