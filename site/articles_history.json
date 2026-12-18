@@ -1,5 +1,50 @@
 [
   {
+    "title": "The PSPO Perfect Storm: How a 2025 Upgrade Caused 100% CPU Usage",
+    "link": "https://www.brentozar.com/archive/2026/12/the-pspo-perfect-storm-a-2025-upgrade-caused-100-cpu-usage/",
+    "summary": "The short story: if your Entity Framework code doesn&#8217;t correctly specify parameter length, you can be in for a real world of hurt when you &#8220;upgrade&#8221; to newer compatibility levels. By no means am I saying newer compatibility levels are bad, or that PSPO is bad! They&#8217;re great, especially in SQL Server 2025 &#8211; but [&#8230;]",
+    "source": "Brent Ozar Unlimited",
+    "tag": "Performance",
+    "pub": "Thu, 17 Dec 2026 13:15:55 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Loading a Quoted, Semicolon-Delimited CSV with Unescaped Quotes into SQL Server",
+    "link": "https://www.sqlservercentral.com/articles/loading-a-quoted-semicolon-delimited-csv-with-unescaped-quotes-into-sql-server",
+    "summary": "This article shows how to load a complex CSV and track down the rows that fail to easily load, as well as add quality checks to the ETL process.\nThe post Loading a Quoted, Semicolon-Delimited CSV with Unescaped Quotes into SQL Server appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 18 Dec 2026 00:00:32 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "How to validate GPS coordinates in SQL Server",
+    "link": "https://www.sqlservercentral.com/articles/how-to-validate-gps-coordinates-in-sql-server",
+    "summary": "Learn how to validate latitude and longitude in SQL Server, reject bad rows with reasons, build geography points safely\nThe post How to validate GPS coordinates in SQL Server appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 18 Dec 2026 00:00:43 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Performance Review: The Annual Appraisal for Your Database",
+    "link": "https://blog.sqlauthority.com/2026/12/18/performance-review-for-your-database/",
+    "summary": "Performance review season is here, so I sat the production database down and went through the form. It took the feedback about as well as anyone does.\nFirst appeared on Performance Review: The Annual Appraisal for Your Database",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Fri, 18 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Migrate MySQL to PostgreSQL: One Real Database, Step by Step (Free Course, Ebook and Code)",
+    "link": "https://blog.sqlauthority.com/2026/12/16/migrate-mysql-to-postgresql-one-real-database-step-by-step-free-course-ebook-and-code/",
+    "summary": "Migrate MySQL to PostgreSQL with one real database: a free video course, a 138-page ebook and every script.\nFirst appeared on Migrate MySQL to PostgreSQL: One Real Database, Step by Step (Free Course, Ebook and Code)",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Wed, 16 Dec 2026 13:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Will 2027 be the year of living stochastically?",
     "link": "https://www.red-gate.com/simple-talk/ai/2027-database-predictions-agentic-ai/",
     "summary": "Jim Czuprynski, a DBA for 45 years, on 2027: agentic AI outpacing governance, security exploits at scale, and AI investment risk for database teams.&#8230;\nThe post Will 2027 be the year of living stochastically? appeared first on Simple Talk.",
@@ -1752,51 +1797,6 @@
     "source": "Brent Ozar Unlimited",
     "tag": "Performance",
     "pub": "Wed, 02 Sep 2026 13:15:33 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Importing Excel files into SQL Server using DuckDB and Python",
-    "link": "https://www.sqlservercentral.com/articles/importing-excel-files-into-sql-server-using-duckdb-and-python",
-    "summary": "Learn to use DuckDB to read data from Excel and then send it to SQL Server with Python and Pandas.\nThe post Importing Excel files into SQL Server using DuckDB and Python appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 02 Sep 2026 00:00:53 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Database Animations: The Difference Between Row Compression and Page Compression",
-    "link": "https://www.sqlservercentral.com/articles/database-animations-the-difference-between-row-compression-and-page-compression",
-    "summary": "What's the difference between SQL Server's row compression and page compression, and when does each one make sense?\nThe post Database Animations: The Difference Between Row Compression and Page Compression appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 02 Sep 2026 00:00:11 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "SQL Server login failures: how to monitor, report, and alert on them (complete guide)",
-    "link": "https://www.red-gate.com/simple-talk/databases/sql-server/sql-server-login-failures-how-to-monitor-report-and-alert-on-them-complete-guide/",
-    "summary": "Learn how to detect and report SQL Server login failures using T-SQL and xp_readerrorlog. Includes ready-to-use scripts for filtering, aggregating, and emailing alerts.&#8230;\nThe post SQL Server login failures: how to monitor, report, and alert on them (complete guide) appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Wed, 02 Sep 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Free Webcast: You Shouldn’t Use SQL Agent for Batch Processes.",
-    "link": "https://www.brentozar.com/archive/2026/09/free-webcast-you-shouldnt-use-sql-agent-for-batch-processes/",
-    "summary": "SQL Server Agent is a solid scheduler for database administration and simple, database-local automation. In a small to midsize shop, it is the right tool for backing up databases, checking for corruption, and maintaining statistics. But as a shop grows in complexity, Agent starts running into its limits, and teams find themselves duct-taping together workarounds [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Tue, 01 Sep 2026 13:15:55 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Emoji Are Obsolete",
-    "link": "https://blog.sqlauthority.com/2026/09/01/emoji-are-obsolete/?utm_source=rss&utm_medium=rss&utm_campaign=emoji-are-obsolete",
-    "summary": "Emoji are obsolete. There, I have written it. I do not entirely believe it.\nA few days ago I wrote to a client: \"We need to talk about the index strategy.\"\nFirst appeared on Emoji Are Obsolete",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Tue, 01 Sep 2026 01:30:25 +0000",
     "ai_summary": ""
   }
 ]
