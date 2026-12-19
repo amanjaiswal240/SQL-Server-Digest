@@ -1,5 +1,23 @@
 [
   {
+    "title": "2027 tech predictions: what database experts expect from AI, careers, security, and more",
+    "link": "https://www.red-gate.com/simple-talk/opinion/editorials/2027-tech-predictions-database-experts-ai/",
+    "summary": "Five database and tech experts share what surprised them in 2026, what will matter in 2027, and which AI bets are safe or overhyped.&#8230;\nThe post 2027 tech predictions: what database experts expect from AI, careers, security, and more appeared first on Simple Talk.",
+    "source": "Simple Talk (Redgate)",
+    "tag": "Deep Dive",
+    "pub": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Fix a Slow Query Without Changing the App: SQL Server, PostgreSQL and MySQL (Free Video and Code)",
+    "link": "https://blog.sqlauthority.com/2026/12/18/fix-a-slow-query-without-changing-the-app-sql-server-postgresql-and-mysql-free-video-and-code/",
+    "summary": "Fix a slow query without changing the app. A short free video and code show how SQL Server, PostgreSQL 19 and MySQL each steer one query from the server side.\nFirst appeared on Fix a Slow Query Without Changing the App: SQL Server, PostgreSQL and MySQL (Free Video and Code)",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Fri, 18 Dec 2026 13:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "The PSPO Perfect Storm: How a 2025 Upgrade Caused 100% CPU Usage",
     "link": "https://www.brentozar.com/archive/2026/12/the-pspo-perfect-storm-a-2025-upgrade-caused-100-cpu-usage/",
     "summary": "The short story: if your Entity Framework code doesn&#8217;t correctly specify parameter length, you can be in for a real world of hurt when you &#8220;upgrade&#8221; to newer compatibility levels. By no means am I saying newer compatibility levels are bad, or that PSPO is bad! They&#8217;re great, especially in SQL Server 2025 &#8211; but [&#8230;]",
@@ -1780,23 +1798,5 @@
     "tag": "DBA Life",
     "pub": "Tue, 13 Feb 2024 17:41:20 +0000",
     "ai_summary": null
-  },
-  {
-    "title": "Enforce a specific constraint to be checked first?",
-    "link": "https://am2.co/2023/10/enforce-a-specific-constraint-to-be-checked-first/?utm_source=rss&utm_medium=rss&utm_campaign=enforce-a-specific-constraint-to-be-checked-first",
-    "summary": "Question I have the following SQL Server table : create table Account( -- column names with their data types and properties Id int not null identity primary key, User varchar(50) not null, Job varchar(200) not null, -- table limitations constraint UniqueUserPerAccount unique (User), constraint UniqueJobPerAccount ... [Read More]\nThe post Enforce a specific constraint to be checked first? appeared first on Andy M Mallon - AM².",
-    "source": "Andy Mallon (am2)",
-    "tag": "DBA Life",
-    "pub": "Sat, 07 Oct 2023 01:09:33 +0000",
-    "ai_summary": null
-  },
-  {
-    "title": "Who’s Hiring Database People? September 2026 Edition",
-    "link": "https://www.brentozar.com/archive/2026/09/whos-hiring-database-people-september-2026-edition/",
-    "summary": "Is your company hiring for a database position as of September 2026? Do you wanna work with the kinds of people who read this blog? Let&#8217;s make a love connection. If your company is hiring, leave a comment. The rules: Your comment must include the job title, and either a link to the full job [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Wed, 02 Sep 2026 13:15:33 +0000",
-    "ai_summary": ""
   }
 ]
