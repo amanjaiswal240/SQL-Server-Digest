@@ -1,5 +1,14 @@
 [
   {
+    "title": "SQL Server 2016 to 2025 Migration – Part 2: Production Cutover and Post-Migration Tasks",
+    "link": "https://www.sqlservercentral.com/articles/sql-server-2016-to-2025-migration-part-2-production-cutover-and-post-migration-tasks",
+    "summary": "Learn about practical execution of an enterprise level SQL Server upgrade project, which includes, preparing a new Azure infrastructure, configuring Windows Clusters and Always On Availability Group, Database migration using log shipping and performing a production cutover.\nThe post SQL Server 2016 to 2025 Migration – Part 2: Production Cutover and Post-Migration Tasks appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Mon, 21 Dec 2026 00:00:43 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "2027 tech predictions: what database experts expect from AI, careers, security, and more",
     "link": "https://www.red-gate.com/simple-talk/opinion/editorials/2027-tech-predictions-database-experts-ai/",
     "summary": "Five database and tech experts share what surprised them in 2026, what will matter in 2027, and which AI bets are safe or overhyped.&#8230;\nThe post 2027 tech predictions: what database experts expect from AI, careers, security, and more appeared first on Simple Talk.",
@@ -1788,15 +1797,6 @@
     "source": "Andy Mallon (am2)",
     "tag": "DBA Life",
     "pub": "Thu, 29 Aug 2024 15:19:07 +0000",
-    "ai_summary": null
-  },
-  {
-    "title": "T-SQL Tuesday: The last ticket I closed",
-    "link": "https://am2.co/2024/02/the-last-ticket-i-closed/?utm_source=rss&utm_medium=rss&utm_campaign=the-last-ticket-i-closed",
-    "summary": "For this month&#8217;s T-SQL Tuesday, Brent Ozar (blog&#124;Instagram) asks us to describe the most recent ticket we closed. &#8220;We had a pretty significant wait spike&#8230;&#8221; The literal last ticket I closed was &#8220;please run this script in production&#8230;&#8221;, and I don&#8217;t think it would be ... [Read More]\nThe post T-SQL Tuesday: The last ticket I closed appeared first on Andy M Mallon - AM².",
-    "source": "Andy Mallon (am2)",
-    "tag": "DBA Life",
-    "pub": "Tue, 13 Feb 2024 17:41:20 +0000",
     "ai_summary": null
   }
 ]
