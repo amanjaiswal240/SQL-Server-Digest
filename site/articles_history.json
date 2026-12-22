@@ -1,5 +1,32 @@
 [
   {
+    "title": "The Naughty and Nice List for DBAs, 2026 Edition",
+    "link": "https://blog.sqlauthority.com/2026/12/22/naughty-and-nice-list-for-dbas/",
+    "summary": "The naughty and nice list, database edition. Everything on it turned up in real work this year, and most of it turned up more than once.\nFirst appeared on The Naughty and Nice List for DBAs, 2026 Edition",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Tue, 22 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Stop Bad Data Before It Gets In: SQL Server, PostgreSQL, MySQL and MongoDB (Free Video and Code)",
+    "link": "https://blog.sqlauthority.com/2026/12/21/stop-bad-data-before-it-gets-in-sql-server-postgresql-mysql-and-mongodb-free-video-and-code/",
+    "summary": "Stop bad data before it gets in. A short free video and code show how SQL Server, PostgreSQL, MySQL and MongoDB each refuse a bad row at the door.\nFirst appeared on Stop Bad Data Before It Gets In: SQL Server, PostgreSQL, MySQL and MongoDB (Free Video and Code)",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Mon, 21 Dec 2026 13:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Twelve Days of Query Tuning: One Small Fix a Day",
+    "link": "https://blog.sqlauthority.com/2026/12/21/twelve-days-of-query-tuning/",
+    "summary": "Twelve days of query tuning, one fix a day, none of them taking more than an hour. Slow weeks are the best weeks for this.\nFirst appeared on Twelve Days of Query Tuning: One Small Fix a Day",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Mon, 21 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "SQL Server 2016 to 2025 Migration – Part 2: Production Cutover and Post-Migration Tasks",
     "link": "https://www.sqlservercentral.com/articles/sql-server-2016-to-2025-migration-part-2-production-cutover-and-post-migration-tasks",
     "summary": "Learn about practical execution of an enterprise level SQL Server upgrade project, which includes, preparing a new Azure infrastructure, configuring Windows Clusters and Always On Availability Group, Database migration using log shipping and performing a production cutover.\nThe post SQL Server 2016 to 2025 Migration – Part 2: Production Cutover and Post-Migration Tasks appeared first on SQLServerCentral.",
@@ -1771,32 +1798,5 @@
     "tag": "Tips",
     "pub": "Fri, 04 Sep 2026 01:30:03 +0000",
     "ai_summary": ""
-  },
-  {
-    "title": "Database Animations: The Interview Question Everybody Gets Wrong",
-    "link": "https://www.brentozar.com/archive/2026/09/database-animations-the-interview-question-everybody-gets-wrong/",
-    "summary": "No no, I&#8217;m not just talking about the people answering the interview question. I&#8217;m talking about the people asking the question. Over and over, I see confident interviewers asking, &#8220;How can you tell which column should go first in an index?&#8221; Then I see a confident candidate saying, &#8220;Check to see which column has the most [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Thu, 03 Sep 2026 13:15:59 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Consuming SQL Agent dates & durations",
-    "link": "https://am2.co/2025/03/consuming-sql-agent-dates-durations/?utm_source=rss&utm_medium=rss&utm_campaign=consuming-sql-agent-dates-durations",
-    "summary": "SQL Agent&#8217;s schema is older than me. It handles dates, times, and durations like it&#8217;s 1980 by using integers instead of date/time data types. My buddy Aaron Bertrand talks more about Dating Responsibly so that you can have a good datetime with your own database. ... [Read More]\nThe post Consuming SQL Agent dates &#038; durations appeared first on Andy M Mallon - AM².",
-    "source": "Andy Mallon (am2)",
-    "tag": "DBA Life",
-    "pub": "Fri, 07 Mar 2025 21:17:43 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Not all stats should be auto-updated",
-    "link": "https://am2.co/2024/08/not-all-stats-should-be-auto-updated/?utm_source=rss&utm_medium=rss&utm_campaign=not-all-stats-should-be-auto-updated",
-    "summary": "Statistics auto-updates are generally a good thing&#8211;auto-update of statistics is the default behavior in SQL Server. Having the freshest information about the data &#8220;shape&#8221; helps to inform the best selection of an execution plan for queries. Except for when it doesn&#8217;t. Because It Depends™️ Let&#8217;s ... [Read More]\nThe post Not all stats should be auto-updated appeared first on Andy M Mallon - AM².",
-    "source": "Andy Mallon (am2)",
-    "tag": "DBA Life",
-    "pub": "Thu, 29 Aug 2024 15:19:07 +0000",
-    "ai_summary": null
   }
 ]
