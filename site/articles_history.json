@@ -1,5 +1,14 @@
 [
   {
+    "title": "How to validate JSON in SQL Server and C# before it reaches production",
+    "link": "https://www.sqlservercentral.com/articles/how-to-validate-json-in-sql-server-and-c-before-it-reaches-production",
+    "summary": "Valid JSON isn't always valid data. Learn how ISJSON, CHECK constraints and System.Text.Json catch bad payloads in SQL Server\nThe post How to validate JSON in SQL Server and C# before it reaches production appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Wed, 23 Dec 2026 00:00:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "The Naughty and Nice List for DBAs, 2026 Edition",
     "link": "https://blog.sqlauthority.com/2026/12/22/naughty-and-nice-list-for-dbas/",
     "summary": "The naughty and nice list, database edition. Everything on it turned up in real work this year, and most of it turned up more than once.\nFirst appeared on The Naughty and Nice List for DBAs, 2026 Edition",
@@ -1788,15 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Fri, 04 Sep 2026 00:00:05 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "NOLOCK: Why It Counts Some Rows Twice and Misses Others",
-    "link": "https://blog.sqlauthority.com/2026/09/04/nolock-why-it-counts-some-rows-twice-and-misses-others/?utm_source=rss&utm_medium=rss&utm_campaign=nolock-why-it-counts-some-rows-twice-and-misses-others",
-    "summary": "NOLOCK is not a safe performance fix, it is a decision to reduce blocking by accepting an answer that may never have been true. The whole problem is that nobody who types it thinks they are making that trade.\nFirst appeared on NOLOCK: Why It Counts Some Rows Twice and Misses Others",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Fri, 04 Sep 2026 01:30:03 +0000",
     "ai_summary": ""
   }
 ]
