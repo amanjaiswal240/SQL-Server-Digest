@@ -1,5 +1,41 @@
 [
   {
+    "title": "Stack-ish: Fake Stack Overflow to Help You Play with Migrations",
+    "link": "https://www.brentozar.com/archive/2026/12/stack-ish-fake-stack-overflow-to-help-you-play-with-migrations/",
+    "summary": "These days, a lot of us are facing questions like: Could we move our SQL Server data elsewhere, like Postgres? Could we move our T-SQL code over to PL/pgSQL? Could we avoid doing that altogether by running Babelfish, which can kinda-sorta let you run SQL Server apps hosted in Postgres? You could theoretically just start trying [&#8230;]",
+    "source": "Brent Ozar Unlimited",
+    "tag": "Performance",
+    "pub": "Thu, 24 Dec 2026 13:15:54 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "Create an HTML Report on the Status of SQL Server Agent Jobs",
+    "link": "https://www.sqlservercentral.com/articles/create-an-html-report-on-the-status-of-sql-server-agent-jobs",
+    "summary": "SQL Server jobs are an integral part of any SQL Server environment. These jobs run a predefined set of tasks and commands at specified intervals, ensuring the database is up-to-date and performing optimally. As a database administrator, it is essential to regularly monitor the status of SQL Server jobs. One way to do this is [&#8230;]\nThe post Create an HTML Report on the Status of SQL Server Agent Jobs appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Wed, 03 May 2023 00:00:50 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "SQL ART: A Christmas Box for the Elf: Celebrating Boxing Day With SQL Server Spatial Geometry",
+    "link": "https://www.sqlservercentral.com/articles/sql-art-a-christmas-box-for-the-elf-celebrating-boxing-day-with-sql-server-spatial-geometry",
+    "summary": "Celebrate Christmas with a new spatial drawing.\nThe post SQL ART: A Christmas Box for the Elf: Celebrating Boxing Day With SQL Server Spatial Geometry appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Fri, 25 Dec 2026 00:00:37 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "A Letter to a DBA Starting in 2027",
+    "link": "https://blog.sqlauthority.com/2026/12/25/a-letter-to-a-dba-starting-in-2027/",
+    "summary": "A letter to a DBA starting next year, written by somebody who began when finding an answer took three days and a very patient colleague.\nFirst appeared on A Letter to a DBA Starting in 2027",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Fri, 25 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Database Song Memes",
     "link": "https://www.brentozar.com/archive/2026/12/database-song-memes/",
     "summary": "Presented without comment: And if you&#8217;ve got your own ideas, here you go.",
@@ -1761,42 +1797,6 @@
     "source": "Brent Ozar Unlimited",
     "tag": "Performance",
     "pub": "Wed, 09 Sep 2026 13:15:39 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Bi-directional logical replication in PostgreSQL: a practical guide",
-    "link": "https://www.red-gate.com/simple-talk/databases/bi-directional-logical-replication-in-postgresql-a-practical-guide/",
-    "summary": "Learn how bi-directional logical replication works in PostgreSQL 16+, including setup steps, key pros and cons, and whether it's the right fit for your database architecture.&#8230;\nThe post Bi-directional logical replication in PostgreSQL: a practical guide appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Wed, 09 Sep 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How Azure Arc allows a DB admin to become SQL Server sysadmin – the vulnerability explained",
-    "link": "https://www.sqlservercentral.com/articles/how-azure-arc-allows-a-db-admin-to-become-sql-server-sysadmin-the-vulnerability-explained",
-    "summary": "Azure Arc-enabled SQL Server is designed to bring on-premises and multi-cloud SQL Server instances under centralized Azure management, but a newly documented privilege escalation technique shows how that same management workflow can be turned against the server it’s meant to protect. \nThe post How Azure Arc allows a DB admin to become SQL Server sysadmin – the vulnerability explained appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 09 Sep 2026 00:00:04 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Webinar: What Application Owners Need to Know About SQL Server",
-    "link": "https://www.sqlservercentral.com/articles/webinar-what-application-owners-need-to-know-about-sql-server",
-    "summary": "If you own a business application, you’re accountable for its uptime, its cost, and its performance, even if you’ve never opened SQL Server Management Studio in your life. But most guidance out there is written for DBAs, not for the people who actually make decisions about the app.\nThis webinar on Sept 16 is different. We’ll walk through real findings from real SQL Server environments — the kind of things that quietly cause slow page loads, failed backups, and surprise outages — and translate ea",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 09 Sep 2026 00:00:46 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How to mirror data from SQL Server to Microsoft Fabric: complete guide",
-    "link": "https://www.red-gate.com/simple-talk/databases/sql-server/how-to-mirror-data-from-sql-server-to-microsoft-fabric-complete-guide/",
-    "summary": "Learn all about Microsoft Fabric mirroring for SQL Server: how it works, what's new in 2025, setup, limitations, and troubleshooting.&#8230;\nThe post How to mirror data from SQL Server to Microsoft Fabric: complete guide appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Mon, 07 Sep 2026 12:00:00 +0000",
     "ai_summary": ""
   }
 ]
