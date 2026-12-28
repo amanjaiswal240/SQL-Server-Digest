@@ -1,5 +1,14 @@
 [
   {
+    "title": "Ten Ways to Write an Upsert in SQL Server, Measured Under Concurrency",
+    "link": "https://www.sqlservercentral.com/articles/ten-ways-to-write-an-upsert-in-sql-server-measured-under-concurrency",
+    "summary": "Ten ways to write an insert-or-update in SQL Server, run with two, four and eight sessions all racing for the same new key. Four of them lose increments, one reports errors for increments it applied, one deadlocks itself, and four come through clean. The numbers are medians of three runs on one laptop, and the lab that produced them is attached.\nThe post Ten Ways to Write an Upsert in SQL Server, Measured Under Concurrency appeared first on SQLServerCentral.",
+    "source": "SQL Server Central",
+    "tag": "Community",
+    "pub": "Mon, 28 Dec 2026 00:00:03 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Stack-ish: Fake Stack Overflow to Help You Play with Migrations",
     "link": "https://www.brentozar.com/archive/2026/12/stack-ish-fake-stack-overflow-to-help-you-play-with-migrations/",
     "summary": "These days, a lot of us are facing questions like: Could we move our SQL Server data elsewhere, like Postgres? Could we move our T-SQL code over to PL/pgSQL? Could we avoid doing that altogether by running Babelfish, which can kinda-sorta let you run SQL Server apps hosted in Postgres? You could theoretically just start trying [&#8230;]",
@@ -1788,15 +1797,6 @@
     "source": "SQL Authority (Pinal Dave)",
     "tag": "Tips",
     "pub": "Fri, 11 Sep 2026 01:30:57 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Database Animations: How SQL Server’s JSON Indexes Work",
-    "link": "https://www.brentozar.com/archive/2026/09/database-animations-how-sql-servers-json-indexes-work/",
-    "summary": "By popular demand, SQL Server 2025 added JSON indexes. You can eat the cake of being able to store practically schema-less JSON blobs as part of each row, and have it too by querying specific values quickly. (The common phrase is to &#8220;have your cake and eat it too&#8221;, but did you ever think about [&#8230;]",
-    "source": "Brent Ozar Unlimited",
-    "tag": "Performance",
-    "pub": "Wed, 09 Sep 2026 13:15:39 +0000",
     "ai_summary": ""
   }
 ]
