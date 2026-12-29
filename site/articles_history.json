@@ -1,5 +1,23 @@
 [
   {
+    "title": "[Video] How to Think Like the SQL Server & PostgreSQL Engines",
+    "link": "https://www.brentozar.com/archive/2026/12/video-how-to-think-like-the-sql-server-postgresql-engines/",
+    "summary": "You’re a developer or a DBA, and you’re comfortable writing queries to get the data you need. You’re much less comfortable trying to design the right indexes for your database server. In my totally free How to Think Like the Engine class, you’ll learn how the SQL Server and Postgres database engines look at your [&#8230;]",
+    "source": "Brent Ozar Unlimited",
+    "tag": "Performance",
+    "pub": "Mon, 28 Dec 2026 13:15:49 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "The Year-End DBA Desk: Find Six Objects",
+    "link": "https://blog.sqlauthority.com/2026/12/27/year-end-dba-desk/",
+    "summary": "The year-end DBA desk is a quiet find-six puzzle. Scan twelve small drawings and locate the objects named in the post.\nFirst appeared on The Year-End DBA Desk: Find Six Objects",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Sun, 27 Dec 2026 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "Ten Ways to Write an Upsert in SQL Server, Measured Under Concurrency",
     "link": "https://www.sqlservercentral.com/articles/ten-ways-to-write-an-upsert-in-sql-server-measured-under-concurrency",
     "summary": "Ten ways to write an insert-or-update in SQL Server, run with two, four and eight sessions all racing for the same new key. Four of them lose increments, one reports errors for increments it applied, one deadlocks itself, and four come through clean. The numbers are medians of three runs on one laptop, and the lab that produced them is attached.\nThe post Ten Ways to Write an Upsert in SQL Server, Measured Under Concurrency appeared first on SQLServerCentral.",
@@ -1779,24 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Fri, 11 Sep 2026 00:00:41 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "How to avoid demo fails when presenting at tech conferences",
-    "link": "https://www.red-gate.com/simple-talk/career/how-to-avoid-demo-fails-when-presenting-at-tech-conferences/",
-    "summary": "Two-thirds of conference demos fail. Here's a  checklist for ensuring bulletproof sessions - from realistic goals to backup videos that save the day.&#8230;\nThe post How to avoid demo fails when presenting at tech conferences appeared first on Simple Talk.",
-    "source": "Simple Talk (Redgate)",
-    "tag": "Deep Dive",
-    "pub": "Thu, 10 Sep 2026 12:00:00 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "Every Database Has These Seven Tables",
-    "link": "https://blog.sqlauthority.com/2026/09/11/every-database-has-these-seven-tables/?utm_source=rss&utm_medium=rss&utm_campaign=every-database-has-these-seven-tables",
-    "summary": "You can walk into any company on earth, open the production database, and find the same seven tables. Different industry, different continent, different decade. The same seven tables.\nFirst appeared on Every Database Has These Seven Tables",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Fri, 11 Sep 2026 01:30:57 +0000",
     "ai_summary": ""
   }
 ]
