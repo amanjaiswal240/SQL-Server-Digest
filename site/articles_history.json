@@ -1,5 +1,23 @@
 [
   {
+    "title": "Checking suspect_pages for Early Warning of Corruption",
+    "link": "https://blog.sqlauthority.com/2027/01/02/checking-suspect-pages-for-early-warning-of-corruption/",
+    "summary": "Read suspect_pages event types, distinguish old repair records from current damage, and plan CHECKDB and backup checks after warnings.\nFirst appeared on Checking suspect_pages for Early Warning of Corruption",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Sat, 02 Jan 2027 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
+    "title": "AI Readiness Test: Your Data Is the Moat. Would It Pass?",
+    "link": "https://blog.sqlauthority.com/2027/01/01/ai-readiness-test-your-data-is-the-moat-would-it-pass/",
+    "summary": "An AI readiness test works best on one question your team already argues about. Sales says five active customers, Billing says four, Finance says two and AI says seven. This post follows one customer through two systems, gives a 12-question scorecard, and shows in SQL Server how a wrong query can return the right total.\nFirst appeared on AI Readiness Test: Your Data Is the Moat. Would It Pass?",
+    "source": "SQL Authority (Pinal Dave)",
+    "tag": "Tips",
+    "pub": "Fri, 01 Jan 2027 01:30:00 +0000",
+    "ai_summary": ""
+  },
+  {
     "title": "[Video] Database Questions from Las Vegas: Ghost Rows, Extended Properties and Community Tools",
     "link": "https://www.brentozar.com/archive/2026/12/video-database-questions-from-las-vegas-ghost-rows-extended-properties-and-community-tools/",
     "summary": "Happy holidays! As we wind down the end of the year, let&#8217;s think back about the state of AI across this year, how quickly things changed, how our careers were impacted, and then take your top-voted questions. Let&#8217;s go through your top-voted questions from https://www.brentozar.com/ask/. Prefer listening to this via podcast? Good news! You can [&#8230;]",
@@ -1779,24 +1797,6 @@
     "source": "SQL Server Central",
     "tag": "Community",
     "pub": "Wed, 16 Sep 2026 00:00:52 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "SQL Server login failures: how to monitor, report, and alert on them",
-    "link": "https://www.sqlservercentral.com/articles/sql-server-login-failures-how-to-monitor-report-and-alert-on-them",
-    "summary": "This guide walks through how to pull login failure data using sys.xp_readerrorlog, filter it by time and error type, parse it into readable columns, aggregate repeat offenders, and automatically email a summary report — turning a passive log file into an active security and troubleshooting tool.\nThe post SQL Server login failures: how to monitor, report, and alert on them appeared first on SQLServerCentral.",
-    "source": "SQL Server Central",
-    "tag": "Community",
-    "pub": "Wed, 16 Sep 2026 00:00:02 +0000",
-    "ai_summary": ""
-  },
-  {
-    "title": "AI Execution Plan Analysis: I Gave It My Plan and Asked What Was Wrong",
-    "link": "https://blog.sqlauthority.com/2026/09/16/ai-execution-plan-analysis-i-gave-it-my-plan-and-asked-what-was-wrong/",
-    "summary": "I did not hand it a plan with a spill in it. Everybody can find a spill. I handed it a plan with no warnings at all, where every number on the screen looked healthy, and the query underneath was reading five million rows to return seventeen.\nFirst appeared on AI Execution Plan Analysis: I Gave It My Plan and Asked What Was Wrong",
-    "source": "SQL Authority (Pinal Dave)",
-    "tag": "Tips",
-    "pub": "Wed, 16 Sep 2026 01:30:59 +0000",
     "ai_summary": ""
   }
 ]
